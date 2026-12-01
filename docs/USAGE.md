@@ -15,8 +15,10 @@ your documents stay there unless you send them somewhere yourself.
   count the entries; one tree per document, anchors (`&name`) and aliases (`*name`) marked.
 - Editing in the tree: keys and values (quoting and block style kept where they fit), the
   type of a value, entries added, duplicated, moved and removed.
-- Problems with line and column: syntax errors, tabs used for indentation, duplicate keys,
-  aliases without their anchor, and what does not fit a chosen JSON Schema.
+- Problems with line and column, the exact place underlined in the code: syntax errors at
+  their cause (a line indented under a key that already has a value, a `{` or `[` or a quote
+  never closed), tabs used for indentation, duplicate keys, aliases without their anchor, and
+  what does not fit a chosen JSON Schema.
 - **Format**: consistent indentation, flow style (`{a: 1}`, `[1, 2]`) written as block
   style, comments kept.
 - Convert to JSON (several documents become an array), JSON Lines, CSV (a sequence of

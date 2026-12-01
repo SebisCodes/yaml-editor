@@ -8,16 +8,16 @@
  *      tabs that show the data.
  */
 
-import { parse, getModelValue, getSchemaProblems, TooManyValues } from './datatree.js?v=13';
+import { parse, getModelValue, getSchemaProblems, TooManyValues } from './datatree.js?v=14';
 import { store } from './files.js?v=8';
 import { state, ui, areas, FORMAT, getElement } from './state.js?v=2';
-import { renderMarks } from './code-view.js?v=5';
-import { renderProblems } from './problems.js?v=5';
-import { renderValuePanel } from './value-panel.js?v=5';
-import { renderSchemaPanel } from './schema-panel.js?v=5';
-import { renderConvertResult } from './conversion-panel.js?v=5';
-import { updateTreeView, getTreeModel } from './tree-views.js?v=1';
-import { renderTemplateControls } from './template-panel.js?v=2';
+import { renderMarks } from './code-view.js?v=6';
+import { renderProblems } from './problems.js?v=6';
+import { renderValuePanel } from './value-panel.js?v=6';
+import { renderSchemaPanel } from './schema-panel.js?v=6';
+import { renderConvertResult } from './conversion-panel.js?v=6';
+import { updateTreeView, getTreeModel } from './tree-views.js?v=2';
+import { renderTemplateControls } from './template-panel.js?v=3';
 
 /**
  * The schema chosen for the open document.

@@ -4,9 +4,10 @@
  * Positions in the code are character offsets; lines and columns are 0-based here.
  */
 
-import { highlight, escapeHtml } from './datatree.js?v=13';
+import { highlight, escapeHtml } from './datatree.js?v=14';
 import { state, ui, areas, FORMAT, NARROW_SCREEN, formatByteSize, getByteSize } from './state.js?v=2';
-import { updateHistoryUi } from './history.js?v=5';
+import { updateHistoryUi } from './history.js?v=6';
+import { buildMarksHtml } from './problem-marks.js?v=1';
 
 /** The height of a code line in pixels. */
 const LINE_HEIGHT = 20;
@@ -22,8 +23,6 @@ const SIDE_ROOM = 60;
 const SCROLL_MARGIN_LINES = 2;
 /** Where a line the code scrolls to lands: this share of the height from the top. */
 const SCROLL_TARGET_SHARE = 1 / 3;
-/** The class of a marked line, by the kind of its problem. */
-const MARK_CLASS = { error: 'err', schema: 'schema', warn: 'warn' };
 /** The characters the width of the code font is measured over. */
 const PROBE_CHARACTERS = 100;
 
@@ -92,37 +91,13 @@ export function renderCode() {
 }
 
 /**
- * Draws the lines with problems with a colored background.
+ * Draws the problem marks: a colored background behind each line with a problem and a wavy line
+ * under each problem's exact range.
  * @returns {void}
  */
 export function renderMarks() {
-    const code = state.code;
-    let html = '', last = 0;
-    for (const [start, end, className] of getMarkRanges(code)) {
-        if (start < last) continue;
-        html += escapeHtml(code.slice(last, start)) + `<mark class="${className}">` + escapeHtml(code.slice(start, end) || ' ') + '</mark>';
-        last = end;
-    }
-    ui.marks.innerHTML = html + escapeHtml(code.slice(last)) + '\n';
-}
-
-/**
- * Returns the lines to mark: one range per line with a problem, the first problem's kind.
- * @param {string} code - the code.
- * @returns {Array<[number, number, string]>} start, end and class of each line, by position.
- */
-function getMarkRanges(code) {
-    const ranges = [];
-    const seen = new Set();
-    for (const problem of state.problems) {
-        const lineStart = code.lastIndexOf('\n', problem.pos - 1) + 1;
-        if (seen.has(lineStart)) continue;
-        seen.add(lineStart);
-        let lineEnd = code.indexOf('\n', lineStart);
-        if (lineEnd < 0) lineEnd = code.length;
-        ranges.push([lineStart, Math.max(lineEnd, lineStart + 1), MARK_CLASS[problem.kind] || MARK_CLASS.warn]);
-    }
-    return ranges.sort((a, b) => a[0] - b[0]);
+    const problems = state.problems.map(problem => ({ start: problem.pos, end: problem.end, kind: problem.kind }));
+    ui.marks.innerHTML = buildMarksHtml(state.code, problems);
 }
 
 /**

@@ -4,9 +4,9 @@
  */
 
 import { ui, getElements } from './state.js?v=2';
-import { renderValuePanel } from './value-panel.js?v=5';
-import { renderConvertPanel } from './conversion-panel.js?v=5';
-import { renderSchemaPanel } from './schema-panel.js?v=5';
+import { renderValuePanel } from './value-panel.js?v=6';
+import { renderConvertPanel } from './conversion-panel.js?v=6';
+import { renderSchemaPanel } from './schema-panel.js?v=6';
 
 /**
  * Connects the tab buttons of the side panel.

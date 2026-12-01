@@ -4,11 +4,12 @@
  * selects that place in the code and its value in the tree.
  */
 
-import { escapeHtml } from './datatree.js?v=13';
-import { getTreeNodeAtCode } from './tree-views.js?v=1';
+import { escapeHtml } from './datatree.js?v=14';
+import { getTreeNodeAtCode } from './tree-views.js?v=2';
 import { state, ui, areas, NARROW_SCREEN } from './state.js?v=2';
-import { getLineIndex, getColumnIndex, showCodePosition } from './code-view.js?v=5';
-import { showPane } from './layout.js?v=5';
+import { showCodePosition } from './code-view.js?v=6';
+import { formatProblemPlace, getProblemRange } from './problem-marks.js?v=1';
+import { showPane } from './layout.js?v=6';
 
 /** The most problems the list shows. */
 const MAX_SHOWN = 80;
@@ -55,7 +56,7 @@ function getCountText(problems) {
  * @returns {string} the row as HTML.
  */
 function renderProblemRow(problem, index) {
-    return `<li class="${ROW_CLASS[problem.kind] || 'warn'}"><div class="pr-row" role="button" tabindex="0" data-prob="${index}"><span class="kind">${ROW_MARK[problem.kind] || '!'}</span><span class="line-number">Line ${getLineIndex(problem.pos) + 1}, column ${getColumnIndex(problem.pos) + 1}</span><span>${escapeHtml(problem.msg)}</span></div></li>`;
+    return `<li class="${ROW_CLASS[problem.kind] || 'warn'}"><div class="pr-row" role="button" tabindex="0" data-prob="${index}"><span class="kind">${ROW_MARK[problem.kind] || '!'}</span><span class="line-number">${formatProblemPlace(state.code, problem.pos)}</span><span>${escapeHtml(problem.msg)}</span></div></li>`;
 }
 
 /**
@@ -82,7 +83,8 @@ function handleProblemClick(event) {
     if (!row) return;
     const problem = state.problems[+row.dataset.prob];
     if (NARROW_SCREEN.matches) showPane('code');
-    showCodePosition(problem.pos, true, Math.max(problem.pos, Math.min(problem.end ?? problem.pos, state.code.length)));
+    const range = getProblemRange(state.code, problem.pos, problem.end);
+    showCodePosition(range.start, true, range.end);
     const node = getTreeNodeAtCode(problem.pos);
     if (node) areas.tree.selectNode(node);
 }

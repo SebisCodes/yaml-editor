@@ -7,8 +7,8 @@
 
 import { openDialog } from './dialogs.js?v=5';
 import { state, ui, getElement, getElements, getClamped } from './state.js?v=2';
-import { syncScroll } from './code-view.js?v=5';
-import { saveDocument } from './storage.js?v=5';
+import { syncScroll } from './code-view.js?v=6';
+import { saveDocument } from './storage.js?v=6';
 
 /** The smallest and largest share of the width the code takes. */
 const MIN_SPLIT = 0.15;

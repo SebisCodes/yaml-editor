@@ -22,44 +22,44 @@
  *   5. offer the test hook window.yamlEditor.
  */
 
-import { createI18n } from './i18n.js?v=25';
+import { createI18n } from './i18n.js?v=26';
 import { createWrap } from './wrap.js?v=5';
 import { createAiStatus } from './aistatus.js?v=9';
 import { createSync } from './sync.js?v=25';
 import './export-menu.js?v=6';
-import { startConvert } from './convert-to.js?v=15';
-import { importYamlLibrary, TooManyValues, setTemplateSyntax } from './datatree.js?v=13';
+import { startConvert } from './convert-to.js?v=16';
+import { importYamlLibrary, TooManyValues, setTemplateSyntax } from './datatree.js?v=14';
 import { getTemplateSyntax, getTemplateNameByAddress } from './template-tags.js?v=2';
 import { START } from './samples.js?v=4';
 import { store } from './files.js?v=8';
 import { createAi } from './ai.js?v=10';
 import { createMcp } from './mcp.js?v=5';
 import { state, ui, areas, FORMAT, showToast, translate } from './state.js?v=2';
-import { startCodeView, renderCode, syncScroll, showCodePosition } from './code-view.js?v=5';
-import { setCode, addHistoryStep, undo, redo } from './history.js?v=5';
-import { getSettings, startStorageSync } from './storage.js?v=5';
-import { updateAnalysis, renderTreeView } from './analysis.js?v=5';
-import { startProblems } from './problems.js?v=5';
-import { createTreeArea, editCodeFromTree } from './tree-panel.js?v=5';
-import { startTreeTools } from './tree-tools.js?v=5';
-import { renderValuePanel, startValuePanel } from './value-panel.js?v=5';
-import { renderInsertPanel, startInsertPanel } from './insert-panel.js?v=5';
-import { startCodeInput } from './code-input.js?v=5';
-import { startConversionPanel, getTidyCode, getConvertibleCode } from './conversion-panel.js?v=5';
-import { startSchemaPanel } from './schema-panel.js?v=5';
-import { startPanelTabs } from './panel-tabs.js?v=5';
-import { showFileName, openDocument, createDocumentsDialog, startDocumentButtons } from './documents.js?v=5';
-import { startFileImport } from './file-import.js?v=5';
-import { startKeyboard } from './keyboard.js?v=5';
-import { showSplit, startLayout, startDialogs } from './layout.js?v=5';
-import { startExportDialog } from './export-dialog.js?v=5';
-import { receiveDocument, importExternalDocument } from './incoming.js?v=6';
-import { startTemplateControls } from './template-panel.js?v=2';
+import { startCodeView, renderCode, syncScroll, showCodePosition } from './code-view.js?v=6';
+import { setCode, addHistoryStep, undo, redo } from './history.js?v=6';
+import { getSettings, startStorageSync } from './storage.js?v=6';
+import { updateAnalysis, renderTreeView } from './analysis.js?v=6';
+import { startProblems } from './problems.js?v=6';
+import { createTreeArea, editCodeFromTree } from './tree-panel.js?v=6';
+import { startTreeTools } from './tree-tools.js?v=6';
+import { renderValuePanel, startValuePanel } from './value-panel.js?v=6';
+import { renderInsertPanel, startInsertPanel } from './insert-panel.js?v=6';
+import { startCodeInput } from './code-input.js?v=6';
+import { startConversionPanel, getTidyCode, getConvertibleCode } from './conversion-panel.js?v=6';
+import { startSchemaPanel } from './schema-panel.js?v=6';
+import { startPanelTabs } from './panel-tabs.js?v=6';
+import { showFileName, openDocument, createDocumentsDialog, startDocumentButtons } from './documents.js?v=6';
+import { startFileImport } from './file-import.js?v=6';
+import { startKeyboard } from './keyboard.js?v=6';
+import { showSplit, startLayout, startDialogs } from './layout.js?v=6';
+import { startExportDialog } from './export-dialog.js?v=6';
+import { receiveDocument, importExternalDocument } from './incoming.js?v=7';
+import { startTemplateControls } from './template-panel.js?v=3';
 import { createTemplateExamples } from './template-examples.js?v=2';
-import { getViewMode, getTreeModel } from './tree-views.js?v=1';
+import { getViewMode, getTreeModel } from './tree-views.js?v=2';
 import {
     getPromptState, getProblemList, getAgentValue, setAgentValue, getFileList, openFileByName, createFile, updateCodeText, showLine,
-} from './agent-api.js?v=5';
+} from './agent-api.js?v=6';
 
 startEditor();
 
