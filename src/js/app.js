@@ -22,45 +22,45 @@
  *   5. offer the test hook window.yamlEditor.
  */
 
-import { createI18n } from './i18n.js?v=27';
+import { createI18n } from './i18n.js?v=28';
 import { createWrap } from './wrap.js?v=5';
 import { createAiStatus } from './aistatus.js?v=9';
 import { createSync } from './sync.js?v=26';
 import './export-menu.js?v=6';
-import { startConvert } from './convert-to.js?v=17';
-import { importYamlLibrary, TooManyValues, setTemplateSyntax } from './datatree.js?v=15';
+import { startConvert } from './convert-to.js?v=18';
+import { importYamlLibrary, TooManyValues, setTemplateSyntax } from './datatree.js?v=16';
 import { getTemplateSyntax, getTemplateNameByAddress } from './template-tags.js?v=2';
 import { START } from './samples.js?v=4';
 import { store } from './files.js?v=8';
 import { createAi } from './ai.js?v=10';
 import { createMcp } from './mcp.js?v=5';
 import { state, ui, areas, FORMAT, showToast, translate } from './state.js?v=2';
-import { startCodeView, renderCode, syncScroll, showCodePosition } from './code-view.js?v=7';
-import { setCode, addHistoryStep, undo, redo } from './history.js?v=7';
-import { getSettings, startStorageSync } from './storage.js?v=7';
-import { updateAnalysis, renderTreeView } from './analysis.js?v=7';
-import { startProblems } from './problems.js?v=7';
-import { createTreeArea, editCodeFromTree } from './tree-panel.js?v=7';
-import { startTreeTools } from './tree-tools.js?v=7';
-import { renderValuePanel, startValuePanel } from './value-panel.js?v=7';
-import { renderInsertPanel, startInsertPanel } from './insert-panel.js?v=7';
-import { startCodeInput } from './code-input.js?v=7';
-import { startConversionPanel, getTidyCode, getConvertibleCode } from './conversion-panel.js?v=7';
-import { startSchemaPanel } from './schema-panel.js?v=7';
-import { startPanelTabs } from './panel-tabs.js?v=7';
-import { showFileName, openDocument, createDocumentsDialog, startDocumentButtons } from './documents.js?v=7';
-import { startFileImport } from './file-import.js?v=7';
-import { startKeyboard } from './keyboard.js?v=7';
-import { showSplit, startLayout, startDialogs } from './layout.js?v=7';
+import { startCodeView, renderCode, syncScroll, showCodePosition } from './code-view.js?v=8';
+import { setCode, addHistoryStep, undo, redo } from './history.js?v=8';
+import { getSettings, startStorageSync } from './storage.js?v=8';
+import { updateAnalysis, renderTreeView } from './analysis.js?v=8';
+import { startProblems } from './problems.js?v=8';
+import { createTreeArea, editCodeFromTree } from './tree-panel.js?v=8';
+import { startTreeTools } from './tree-tools.js?v=8';
+import { renderValuePanel, startValuePanel } from './value-panel.js?v=8';
+import { renderInsertPanel, startInsertPanel } from './insert-panel.js?v=8';
+import { startCodeInput } from './code-input.js?v=8';
+import { startConversionPanel, getTidyCode, getConvertibleCode } from './conversion-panel.js?v=8';
+import { startSchemaPanel } from './schema-panel.js?v=8';
+import { startPanelTabs } from './panel-tabs.js?v=8';
+import { showFileName, openDocument, createDocumentsDialog, startDocumentButtons } from './documents.js?v=8';
+import { startFileImport } from './file-import.js?v=8';
+import { startKeyboard } from './keyboard.js?v=8';
+import { showSplit, startLayout, startDialogs } from './layout.js?v=8';
 import { startSidePanel } from './side-panel.js?v=1';
-import { startExportDialog } from './export-dialog.js?v=7';
-import { receiveDocument, importExternalDocument } from './incoming.js?v=8';
-import { startTemplateControls } from './template-panel.js?v=4';
+import { startExportDialog } from './export-dialog.js?v=8';
+import { receiveDocument, importExternalDocument } from './incoming.js?v=9';
+import { startTemplateControls } from './template-panel.js?v=5';
 import { createTemplateExamples } from './template-examples.js?v=2';
-import { getViewMode, getTreeModel } from './tree-views.js?v=3';
+import { getViewMode, getTreeModel } from './tree-views.js?v=4';
 import {
     getPromptState, getProblemList, getAgentValue, setAgentValue, getFileList, openFileByName, createFile, updateCodeText, showLine,
-} from './agent-api.js?v=7';
+} from './agent-api.js?v=8';
 
 startEditor();
 

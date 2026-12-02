@@ -4,12 +4,12 @@
  * selects that place in the code and its value in the tree.
  */
 
-import { escapeHtml } from './datatree.js?v=15';
-import { getTreeNodeAtCode } from './tree-views.js?v=3';
+import { escapeHtml } from './datatree.js?v=16';
+import { getTreeNodeAtCode } from './tree-views.js?v=4';
 import { state, ui, areas, NARROW_SCREEN } from './state.js?v=2';
-import { showCodePosition } from './code-view.js?v=7';
+import { showCodePosition } from './code-view.js?v=8';
 import { formatProblemPlace, getProblemRange } from './problem-marks.js?v=1';
-import { showPane } from './layout.js?v=7';
+import { showPane } from './layout.js?v=8';
 
 /** The most problems the list shows. */
 const MAX_SHOWN = 80;

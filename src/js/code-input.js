@@ -5,12 +5,12 @@
  * in and out, quotes and brackets go around a selection, "{" and "[" get their partner.
  */
 
-import { getIndentUnit } from './datatree.js?v=15';
+import { getIndentUnit } from './datatree.js?v=16';
 import { state, ui, areas } from './state.js?v=2';
-import { renderCode, syncScroll, setCodeRange } from './code-view.js?v=7';
-import { addHistoryStep, undo, redo } from './history.js?v=7';
-import { startAnalysisTimer } from './analysis.js?v=7';
-import { saveDocument } from './storage.js?v=7';
+import { renderCode, syncScroll, setCodeRange } from './code-view.js?v=8';
+import { addHistoryStep, undo, redo } from './history.js?v=8';
+import { startAnalysisTimer } from './analysis.js?v=8';
+import { saveDocument } from './storage.js?v=8';
 
 /** Code longer than this is read after a longer pause. */
 const LONG_CODE = 200000;

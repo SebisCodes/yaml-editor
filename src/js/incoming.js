@@ -4,12 +4,12 @@
  * of the user's own documents.
  */
 
-import { parse, getModelValue, mergeData } from './datatree.js?v=15';
+import { parse, getModelValue, mergeData } from './datatree.js?v=16';
 import { VIEWER } from './sync.js?v=26';
 import { store } from './files.js?v=8';
 import { state, ui, FORMAT, showToast } from './state.js?v=2';
-import { setCode } from './history.js?v=7';
-import { openDocument, createDocument } from './documents.js?v=7';
+import { setCode } from './history.js?v=8';
+import { openDocument, createDocument } from './documents.js?v=8';
 
 /** The name of a document from the AI without one. */
 const AI_DOCUMENT = 'AI document';

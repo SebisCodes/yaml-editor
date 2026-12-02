@@ -4,17 +4,17 @@
  * user's other documents, and replacing text in the code.
  */
 
-import { formatPath, getNodeAtPath, getPlainValue, parsePath, getAliasTarget } from './datatree.js?v=15';
+import { formatPath, getNodeAtPath, getPlainValue, parsePath, getAliasTarget } from './datatree.js?v=16';
 import { store } from './files.js?v=8';
 import { state, ui, areas } from './state.js?v=2';
-import { getLineIndex, getColumnIndex, getLineStart, showCodePosition } from './code-view.js?v=7';
-import { setCode } from './history.js?v=7';
-import { getSchema } from './analysis.js?v=7';
-import { editCodeFromTree } from './tree-panel.js?v=7';
-import { selectCursorNode } from './tree-tools.js?v=7';
-import { openDocument } from './documents.js?v=7';
+import { getLineIndex, getColumnIndex, getLineStart, showCodePosition } from './code-view.js?v=8';
+import { setCode } from './history.js?v=8';
+import { getSchema } from './analysis.js?v=8';
+import { editCodeFromTree } from './tree-panel.js?v=8';
+import { selectCursorNode } from './tree-tools.js?v=8';
+import { openDocument } from './documents.js?v=8';
 import { BLANK } from './samples.js?v=4';
-import { getTemplatePath } from './tree-views.js?v=3';
+import { getTemplatePath } from './tree-views.js?v=4';
 
 /** The message when the data tools find no data. */
 const NO_DATA = 'The document has no data yet.';

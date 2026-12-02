@@ -6,8 +6,8 @@
 
 import { store } from './files.js?v=8';
 import { state, areas, showToast, STORAGE_FULL } from './state.js?v=2';
-import { setCode } from './history.js?v=7';
-import { showFileName } from './documents.js?v=7';
+import { setCode } from './history.js?v=8';
+import { showFileName } from './documents.js?v=8';
 
 /** The storage key of the settings (the open document and the split). */
 const SETTINGS_KEY = 'yamleditor.v1';

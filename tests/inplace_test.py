@@ -193,6 +193,14 @@ with sync_playwright() as pw:
     page.wait_for_timeout(300)
     check_that('\nteam: ""\nnote:' in code(), 'a mapping becomes an empty string, its lines are gone')
 
+    # A document's head row shows the first comment that stands before its first value
+    page.evaluate('c => %s.setCode(c)' % HOOK, 'a: 1\n--- # second <b>\nb: 2\n---\n\n# third\n# more\nc: 3\n---\nd: 4\n# inner\n')
+    page.wait_for_timeout(300)
+    heads = page.locator('#tree .trow-doc').all_inner_texts()
+    check_that([' '.join(head.split()) for head in heads] == ['Document 1', 'Document 2 # second <b>', 'Document 3 # third', 'Document 4'], 'document heads show the first comment before the value: ' + repr(heads))
+    width = page.evaluate("() => document.documentElement.scrollWidth - document.documentElement.clientWidth")
+    check_that(width <= 0, 'the comment in a document head keeps the page width')
+
     # Several documents: one tree each
     page.evaluate('c => %s.setCode(c)' % HOOK, 'a: 1\n---\nb: 2\n')
     page.wait_for_timeout(300)

@@ -4,9 +4,9 @@
  * Positions in the code are character offsets; lines and columns are 0-based here.
  */
 
-import { highlight, escapeHtml } from './datatree.js?v=15';
+import { highlight, escapeHtml } from './datatree.js?v=16';
 import { state, ui, areas, FORMAT, NARROW_SCREEN, formatByteSize, getByteSize } from './state.js?v=2';
-import { updateHistoryUi } from './history.js?v=7';
+import { updateHistoryUi } from './history.js?v=8';
 import { buildMarksHtml } from './problem-marks.js?v=1';
 
 /** The height of a code line in pixels. */

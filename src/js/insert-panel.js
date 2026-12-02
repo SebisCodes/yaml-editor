@@ -3,11 +3,11 @@
  * edit of the code through tree-panel.js), and pieces of YAML put in at the code cursor.
  */
 
-import { escapeHtml, getIndentUnit, getAliasTarget } from './datatree.js?v=15';
+import { escapeHtml, getIndentUnit, getAliasTarget } from './datatree.js?v=16';
 import { state, ui, areas, showToast } from './state.js?v=2';
-import { setCodeRange } from './code-view.js?v=7';
-import { addHistoryStep } from './history.js?v=7';
-import { editCodeFromTree, CHOOSE_VALUE, SINGLE_ROOT } from './tree-panel.js?v=7';
+import { setCodeRange } from './code-view.js?v=8';
+import { addHistoryStep } from './history.js?v=8';
+import { editCodeFromTree, CHOOSE_VALUE, SINGLE_ROOT } from './tree-panel.js?v=8';
 
 /** The empty value of each type a button adds. */
 const NEW_VALUES = { string: '', number: 0, boolean: true, null: null, object: {}, array: [] };
