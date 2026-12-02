@@ -7,12 +7,12 @@
  * example is read-only.
  */
 
-import { createTree, editCode, getDocIndex, getAliasTarget, getTemplateEditRefusal } from './datatree.js?v=14';
-import { getTreeCodeRange, getTreePlace, getExampleEditRefusal, getTemplateChange } from './tree-views.js?v=2';
+import { createTree, editCode, getDocIndex, getAliasTarget, getTemplateEditRefusal } from './datatree.js?v=15';
+import { getTreeCodeRange, getTreePlace, getExampleEditRefusal, getTemplateChange } from './tree-views.js?v=3';
 import { state, ui, areas, FORMAT, showToast, translate, getElement } from './state.js?v=2';
-import { showCodePosition } from './code-view.js?v=6';
-import { setCode, addPendingHistoryStep } from './history.js?v=6';
-import { renderValuePanel } from './value-panel.js?v=6';
+import { showCodePosition } from './code-view.js?v=7';
+import { setCode, addPendingHistoryStep } from './history.js?v=7';
+import { renderValuePanel } from './value-panel.js?v=7';
 
 /** The message when the tree cannot be edited because of a syntax error. */
 const BROKEN_CODE = 'The code has a syntax error - fix it first (see above the code), then edit in the tree';

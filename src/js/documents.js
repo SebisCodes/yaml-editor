@@ -9,13 +9,13 @@ import { openConfirmation } from './dialogs.js?v=5';
 import { store } from './files.js?v=8';
 import { createFiles } from './files-dialog.js?v=2';
 import { state, ui, areas, showToast, getElement, getElements } from './state.js?v=2';
-import { setCode, addHistoryStep, updateHistoryUi, undo, redo } from './history.js?v=6';
-import { clearSchemaCache } from './analysis.js?v=6';
-import { saveDocument } from './storage.js?v=6';
-import { renderValuePanel } from './value-panel.js?v=6';
-import { renderSchemaPanel } from './schema-panel.js?v=6';
-import { renderConvertPanel } from './conversion-panel.js?v=6';
-import { openFilePicker } from './file-import.js?v=6';
+import { setCode, addHistoryStep, updateHistoryUi, undo, redo } from './history.js?v=7';
+import { clearSchemaCache } from './analysis.js?v=7';
+import { saveDocument } from './storage.js?v=7';
+import { renderValuePanel } from './value-panel.js?v=7';
+import { renderSchemaPanel } from './schema-panel.js?v=7';
+import { renderConvertPanel } from './conversion-panel.js?v=7';
+import { openFilePicker } from './file-import.js?v=7';
 
 /** The name of a document without one. */
 const DEFAULT_NAME = 'Document';

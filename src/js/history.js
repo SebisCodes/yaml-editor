@@ -4,9 +4,9 @@
  */
 
 import { state, ui, areas, showToast, getElement } from './state.js?v=2';
-import { renderCode } from './code-view.js?v=6';
-import { updateAnalysis } from './analysis.js?v=6';
-import { saveDocument } from './storage.js?v=6';
+import { renderCode } from './code-view.js?v=7';
+import { updateAnalysis } from './analysis.js?v=7';
+import { saveDocument } from './storage.js?v=7';
 
 /** The most undo steps a document keeps. */
 const MAX_STEPS = 300;

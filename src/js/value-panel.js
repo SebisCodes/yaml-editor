@@ -4,11 +4,11 @@
  * and remove it. A change in a field is one edit of the code (tree-panel.js).
  */
 
-import { escapeHtml, formatPath, getAliasTarget, TYPES } from './datatree.js?v=14';
+import { escapeHtml, formatPath, getAliasTarget, TYPES } from './datatree.js?v=15';
 import { state, ui, areas, showToast, getElement, formatByteSize, getByteSize, hasData } from './state.js?v=2';
-import { getLineIndex, getColumnIndex } from './code-view.js?v=6';
-import { editCodeFromTree, runNodeAction, getTypedValue } from './tree-panel.js?v=6';
-import { getTreeCodeRange } from './tree-views.js?v=2';
+import { getLineIndex, getColumnIndex } from './code-view.js?v=7';
+import { editCodeFromTree, runNodeAction, getTypedValue } from './tree-panel.js?v=7';
+import { getTreeCodeRange } from './tree-views.js?v=3';
 
 /** The types the type choice above the tree shows for a value. */
 const TYPE_LABEL = { string: 'string', number: 'number', boolean: 'boolean', null: 'null', object: 'object', array: 'array', alias: 'alias' };

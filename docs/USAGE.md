@@ -109,7 +109,7 @@ documents), `set_document`, `replace_text`, `show_line`, `undo`, and `list_files
 
 The side panel holds **Value**, **Insert**, **Convert** and **Schema**. The button at the top right
 of the work area opens it as a column right of the tree, which gets narrower, and closes it again;
-it is closed when the editor opens. On a phone it is the view **Edit**.
+the editor remembers whether it is open and shows it closed on the first visit. On a phone it is the view **Edit**.
 
 ## Templates with placeholders
 
